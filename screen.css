@@ -1,4 +1,54 @@
-/* Add screen styles below */
-a.active {
-    font-weight: bold;
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  margin: 0;
+}
+
+
+.container {
+  max-width: 600px;
+  margin: 60px auto;
+}
+
+
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+
+.role {
+  color: gray;
+  margin: 5px 0;
+}
+
+.bio {
+  margin: 10px 0 20px;
+}
+
+
+button {
+  padding: 8px 16px;
+  margin: 5px;
+  border: none;
+  background: #333;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.secondary {
+  background: #ddd;
+  color: black;
 }
